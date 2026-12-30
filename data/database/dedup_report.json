@@ -1,0 +1,19 @@
+{
+  "loaded_by_source": {
+    "seed_verified_grammar": 12,
+    "walker_arawakan_2011": 99,
+    "parker_sil_local_pdfs": 2341
+  },
+  "dedup": {
+    "input_units": 2452,
+    "kept_units": 2433,
+    "duplicates_removed": 19,
+    "duplicates_removed_by_source": {
+      "parker_sil_local_pdfs": 19
+    }
+  },
+  "redistributable_units": 111,
+  "license_blocked_by_source": {
+    "parker_sil_local_pdfs": 2322
+  }
+}

@@ -1,0 +1,35 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.egg-info/
+.venv/
+venv/
+build/
+dist/
+
+# Caches & linters
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.coverage
+htmlcov/
+
+# Environment & secrets
+.env
+.env.local
+
+# Raw PDFs, local non-redistributable DBs, and large downloaded CLDF dumps
+data/raw/pdfs/*.pdf
+data/raw/pdfs/_*.json
+data/raw/open_sources/
+data/database/*.csv
+data/database/*.jsonl
+data/database/*.sqlite
+data/interim/
+
+# OS / Editor
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/

@@ -1,0 +1,59 @@
+{
+  "rules_version": "1.0.0",
+  "language": "ccc",
+  "glottocode": "cham1318",
+  "unicode_normalization": "NFC",
+  "glottal_apostrophes": ["'", "ʼ", "’", "`", "´", "ʻ"],
+  "sil_practical_to_ipa": [
+    ["qu", "k"],
+    ["ch", "tʃ"],
+    ["sh", "ʃ"],
+    ["ll", "ʎ"],
+    ["hu", "w"],
+    ["ñ", "ɲ"],
+    ["j", "h"],
+    ["c", "k"],
+    ["y", "j"],
+    ["r", "ɾ"],
+    ["aa", "aː"],
+    ["ee", "eː"],
+    ["ii", "iː"],
+    ["oo", "oː"],
+    ["uu", "uː"]
+  ],
+  "tessmann_1930_to_ipa": [
+    ["tsch", "tʃ"],
+    ["sch", "ʃ"],
+    ["ch", "h"],
+    ["qu", "k"],
+    ["ñ", "ɲ"],
+    ["j", "h"],
+    ["c", "k"],
+    ["y", "j"],
+    ["r", "ɾ"]
+  ],
+  "ipa_normalize": [
+    ["š", "ʃ"],
+    ["č", "tʃ"],
+    ["y", "j"],
+    ["r", "ɾ"],
+    [":", "ː"]
+  ],
+  "ipa_to_sil_practical": {
+    "tʃ": "ch",
+    "tʂ": "ch",
+    "ʃ": "sh",
+    "ʂ": "sh",
+    "ʎ": "ll",
+    "ɲ": "ñ",
+    "ʔ": "'",
+    "h": "j",
+    "j": "y",
+    "ɾ": "r",
+    "aː": "aa",
+    "eː": "ee",
+    "iː": "ii",
+    "oː": "oo",
+    "uː": "uu"
+  }
+}

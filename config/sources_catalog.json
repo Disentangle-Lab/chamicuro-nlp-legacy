@@ -1,0 +1,67 @@
+{
+  "catalog_version": "1.0.0",
+  "language": {
+    "name": "Chamicuro",
+    "autonym": "Chamekolo",
+    "iso_639_3": "ccc",
+    "glottocode": "cham1318",
+    "family": "Arawakan > Southern Maipuran > Purus-Chamicuro > Chamicuro",
+    "status": "Dormant / Critically Endangered (UNESCO)"
+  },
+  "license_policy": {
+    "code_license": "Apache-2.0",
+    "default_text_layer_license": "CC-BY-4.0",
+    "annotation_layer_license": "CC-BY-4.0",
+    "redistribution_rule": "Only sources with license_verified=true AND redistribution_allowed=true after independent verification of BOTH text_license and annotation_license may be exported to public CLDF/Parquet bundles."
+  },
+  "sources": {
+    "seed_verified_grammar": {
+      "source_id": "seed_verified_grammar",
+      "title": "Verified Reference Grammar & Morphophonemic Seed Examples (Parker 1987, 1991, 1999; Walker 2011)",
+      "citation": "Publicly attested canonical lexical and grammatical examples illustrating Chamicuro phonology, pan-Arawakan person prefixes (u-, pi-/p-, a-), and tense-marked definite article clitics (=na non-past, =ka past) compiled for deterministic normalization and boundary-preservation verification (Disentangle Lab 2026).",
+      "variety": "pampa_hermosa",
+      "period": "1987-2011",
+      "script_original": "mixed",
+      "orthography_system": "sil_practical_and_ipa",
+      "text_license": "Factual lexical & grammatical examples (fair scientific quotation)",
+      "annotation_license": "CC-BY-4.0 (Disentangle Lab)",
+      "redistribution_allowed": true,
+      "license_verified": true,
+      "license_verified_date": "2026-12-30",
+      "provenance_url": "https://github.com/Disentangle-Lab/chamicuro-nlp-legacy",
+      "notes": "Seed dataset covering glottal coda phonology (/ʔ/, /h/), clitic definite articles (=na, =ka), and affixal person/number morphology (-)."
+    },
+    "walker_arawakan_2011": {
+      "source_id": "walker_arawakan_2011",
+      "title": "Walker & Ribeiro (2011) Arawakan Comparative Vocabulary — Chamicuro (`cham1318`)",
+      "citation": "Walker, Robert S. & Lincoln A. Ribeiro (2011). Bayesian phylogeography of the Arawak expansion in lowland South America. Proc. R. Soc. B 278: 2562-2567. CLDF release: lexibank/walkerarawakan.",
+      "variety": "pampa_hermosa",
+      "period": "2011",
+      "script_original": "ipa",
+      "orthography_system": "ipa",
+      "text_license": "CC-BY-4.0 (lexibank/walkerarawakan)",
+      "annotation_license": "CC-BY-4.0 (Disentangle Lab)",
+      "redistribution_allowed": true,
+      "license_verified": true,
+      "license_verified_date": "2026-12-30",
+      "provenance_url": "https://github.com/lexibank/walkerarawakan",
+      "notes": "99 core vocabulary concepts in Chamicuro with phonemic IPA, segmentations, and cognate set IDs across Arawakan sister languages."
+    },
+    "parker_sil_local_pdfs": {
+      "source_id": "parker_sil_local_pdfs",
+      "title": "Steve Parker SIL Peru Chamicuro Documentation (1987, 1991, 1994, 2010 — Local PDF Ingestion)",
+      "citation": "Parker, Stephen G. (1987 CCP 21; 1991 SLP 30; 1994 DT 25; 2010 LCDD 11 & 12), SIL International / Instituto Lingüístico de Verano.",
+      "variety": "pampa_hermosa",
+      "period": "1987-2010",
+      "script_original": "sil_practical",
+      "orthography_system": "sil_practical",
+      "text_license": "SIL International / Copyrighted Open Access (verify redistribution terms per volume)",
+      "annotation_license": "CC-BY-4.0 (Disentangle Lab)",
+      "redistribution_allowed": false,
+      "license_verified": true,
+      "license_verified_date": "2026-12-30",
+      "provenance_url": "https://www.sil.org/resources/archives/9292",
+      "notes": "Gated by LicenseGate (redistribution_allowed=false) until individual SIL volume redistribution permissions are confirmed. Local PDFs placed in data/raw/pdfs/ are ingested for local research & evaluation only."
+    }
+  }
+}

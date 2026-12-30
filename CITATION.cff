@@ -1,0 +1,70 @@
+cff-version: 1.2.0
+message: "If you use this software or dataset, please cite it using the metadata below."
+title: "Chamicuro NLP Legacy: Open Comparative Lexicon, Leipzig IGT, Typological Profile, and Persistent KV-Caching Grammar Engine for Chamicuro (ISO 639-3: ccc)"
+version: "0.1.0"
+date-released: "2026-12-30"
+license: "Apache-2.0"
+repository-code: "https://github.com/Disentangle-Lab/chamicuro-nlp-legacy"
+url: "https://huggingface.co/datasets/makitty/chamicuro-nlp-legacy"
+authors:
+  - family-names: "Contreras"
+    given-names: "Maria"
+    alias: "makitty"
+    affiliation: "Disentangle Lab"
+    orcid: "https://orcid.org/0009-0003-0749-4971"
+keywords:
+  - chamicuro
+  - arawakan-languages
+  - amazonian-languages
+  - computational-linguistics
+  - low-resource-nlp
+  - interlinear-glossed-text
+  - historical-linguistics
+  - kv-caching
+  - huggingface-datasets
+references:
+  - type: book
+    title: "Kana acha'taka ijnachale kana chamekolo: Vocabulario y textos chamicuro"
+    authors:
+      - family-names: "Parker"
+        given-names: "Stephen G."
+      - family-names: "Orbe Caro"
+        given-names: "Gregorio"
+      - family-names: "Patow Chota"
+        given-names: "Alfonso"
+    year: 1987
+    publisher:
+      name: "Instituto Lingüístico de Verano (SIL Peru)"
+  - type: book
+    title: "Estudios sobre la fonología del chamicuro"
+    authors:
+      - family-names: "Parker"
+        given-names: "Stephen G."
+    year: 1991
+    publisher:
+      name: "Instituto Lingüístico de Verano (SIL Peru)"
+  - type: book
+    title: "Datos adicionales del idioma chamicuro"
+    authors:
+      - family-names: "Parker"
+        given-names: "Stephen G."
+    year: 1994
+    publisher:
+      name: "Instituto Lingüístico de Verano (SIL Peru)"
+  - type: article
+    title: "Chamicuro data: exhaustive list (Datos del chamicuro: lista exhaustiva)"
+    authors:
+      - family-names: "Parker"
+        given-names: "Steve"
+    year: 2010
+    journal: "SIL Language and Culture Documentation and Description"
+    volume: "12"
+  - type: article
+    title: "Bayesian phylogeography of the Arawak expansion in lowland South America"
+    authors:
+      - family-names: "Walker"
+        given-names: "Robert S."
+      - family-names: "Ribeiro"
+        given-names: "Lincoln A."
+    year: 2011
+    journal: "Proceedings of the Royal Society B"

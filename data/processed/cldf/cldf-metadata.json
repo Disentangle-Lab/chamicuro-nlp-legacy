@@ -1,0 +1,25 @@
+{
+  "@context": [
+    "http://www.w3.org/ns/csvw",
+    {
+      "@language": "en"
+    }
+  ],
+  "dc:conformsTo": "http://cldf.clld.org/v1.0/terms.rdf#Wordlist",
+  "dc:title": "Chamicuro NLP Legacy CLDF Package (ccc / cham1318)",
+  "dc:license": "https://creativecommons.org/licenses/by/4.0/",
+  "tables": [
+    {
+      "url": "languages.csv",
+      "dc:conformsTo": "http://cldf.clld.org/v1.0/terms.rdf#LanguageTable"
+    },
+    {
+      "url": "forms.csv",
+      "dc:conformsTo": "http://cldf.clld.org/v1.0/terms.rdf#FormTable"
+    },
+    {
+      "url": "examples.csv",
+      "dc:conformsTo": "http://cldf.clld.org/v1.0/terms.rdf#ExampleTable"
+    }
+  ]
+}

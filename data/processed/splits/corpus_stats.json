@@ -1,0 +1,21 @@
+{
+  "total_units": 2433,
+  "by_source": {
+    "seed_verified_grammar": 12,
+    "walker_arawakan_2011": 99,
+    "parker_sil_local_pdfs": 2322
+  },
+  "by_variety": {
+    "pampa_hermosa": 2433
+  },
+  "by_unit_type": {
+    "word": 2276,
+    "sentence": 2,
+    "phrase": 155
+  },
+  "by_boundary_gold_level": {
+    "full_gold": 1405,
+    "unsegmented": 1028
+  },
+  "unique_doc_ids": 19
+}

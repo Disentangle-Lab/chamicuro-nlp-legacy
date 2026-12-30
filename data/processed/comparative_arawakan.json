@@ -1,0 +1,671 @@
+{
+  "language": "Chamicuro",
+  "iso639_3": "ccc",
+  "glottocode": "cham1318",
+  "total_arawakan_languages_compared": 59,
+  "chamicuro_cognatesets_total": 68,
+  "chamicuro_unique_lexical_innovations": 1,
+  "chamicuro_phonotactics_walker2011": {
+    "n_forms": 99,
+    "with_glottal_stop_ʔ": 26,
+    "with_glottal_stop_pct": 26.26,
+    "with_glottal_h": 30,
+    "with_glottal_h_pct": 30.3,
+    "with_palatal_ʃ_tʃ_ɲ_ʎ": 28,
+    "with_palatal_pct": 28.28
+  },
+  "top_closest_arawakan_relatives": [
+    {
+      "language_id": "Yanesha",
+      "name": "Yanesha'",
+      "glottocode": "yane1238",
+      "iso639_3": "ame",
+      "country": "",
+      "shared_cognates": 47,
+      "chamicuro_overlap_pct": 69.12,
+      "jaccard_similarity": 0.5222,
+      "mean_norm_levenshtein_on_cognates": 0.8455,
+      "sample_cognate_pairs": [
+        {
+          "concept": "all",
+          "chamicuro": "tiliʃika",
+          "sister": "aljowen",
+          "cognateset_id": "all-31"
+        },
+        {
+          "concept": "black",
+          "chamicuro": "kosewa",
+          "sister": "keljue",
+          "cognateset_id": "black-578"
+        },
+        {
+          "concept": "blood",
+          "chamicuro": "iila",
+          "sister": "yeʐaʃ",
+          "cognateset_id": "blood-148"
+        },
+        {
+          "concept": "bone",
+          "chamicuro": "kahpu",
+          "sister": "nopats",
+          "cognateset_id": "bone-151"
+        },
+        {
+          "concept": "breast",
+          "chamicuro": "teni",
+          "sister": "momoɾets",
+          "cognateset_id": "breast-257"
+        }
+      ]
+    },
+    {
+      "language_id": "Avane",
+      "name": "Avane",
+      "glottocode": "bani1254",
+      "iso639_3": "bvv",
+      "country": "",
+      "shared_cognates": 36,
+      "chamicuro_overlap_pct": 52.94,
+      "jaccard_similarity": 0.3564,
+      "mean_norm_levenshtein_on_cognates": 0.8444,
+      "sample_cognate_pairs": [
+        {
+          "concept": "all",
+          "chamicuro": "tiliʃika",
+          "sister": "paːyalu",
+          "cognateset_id": "all-31"
+        },
+        {
+          "concept": "big",
+          "chamicuro": "ʂohta",
+          "sister": "ʂutsi",
+          "cognateset_id": "big-56"
+        },
+        {
+          "concept": "blood",
+          "chamicuro": "iila",
+          "sister": "-miya-ʂi",
+          "cognateset_id": "blood-148"
+        },
+        {
+          "concept": "bone",
+          "chamicuro": "kahpu",
+          "sister": "-ʂimapiye",
+          "cognateset_id": "bone-151"
+        },
+        {
+          "concept": "breast",
+          "chamicuro": "teni",
+          "sister": "-tsini-ʂi",
+          "cognateset_id": "breast-257"
+        }
+      ]
+    },
+    {
+      "language_id": "WarekenaVelha",
+      "name": "Warekena Velha",
+      "glottocode": "ware1255",
+      "iso639_3": "",
+      "country": "",
+      "shared_cognates": 34,
+      "chamicuro_overlap_pct": 50.0,
+      "jaccard_similarity": 0.3301,
+      "mean_norm_levenshtein_on_cognates": 0.8074,
+      "sample_cognate_pairs": [
+        {
+          "concept": "all",
+          "chamicuro": "tiliʃika",
+          "sister": "payalu",
+          "cognateset_id": "all-31"
+        },
+        {
+          "concept": "big",
+          "chamicuro": "ʂohta",
+          "sister": "ʃutʃi",
+          "cognateset_id": "big-56"
+        },
+        {
+          "concept": "blood",
+          "chamicuro": "iila",
+          "sister": "miaʃi",
+          "cognateset_id": "blood-148"
+        },
+        {
+          "concept": "bone",
+          "chamicuro": "kahpu",
+          "sister": "ʃimapie",
+          "cognateset_id": "bone-151"
+        },
+        {
+          "concept": "breast",
+          "chamicuro": "teni",
+          "sister": "tʃini",
+          "cognateset_id": "breast-257"
+        }
+      ]
+    },
+    {
+      "language_id": "Yavitero",
+      "name": "Yavitero",
+      "glottocode": "yavi1244",
+      "iso639_3": "yvt",
+      "country": "",
+      "shared_cognates": 34,
+      "chamicuro_overlap_pct": 50.0,
+      "jaccard_similarity": 0.3333,
+      "mean_norm_levenshtein_on_cognates": 0.8157,
+      "sample_cognate_pairs": [
+        {
+          "concept": "all",
+          "chamicuro": "tiliʃika",
+          "sister": "huľ̥iana",
+          "cognateset_id": "all-31"
+        },
+        {
+          "concept": "black",
+          "chamicuro": "kosewa",
+          "sister": "mumuhi",
+          "cognateset_id": "black-578"
+        },
+        {
+          "concept": "blood",
+          "chamicuro": "iila",
+          "sister": "miya",
+          "cognateset_id": "blood-148"
+        },
+        {
+          "concept": "bone",
+          "chamicuro": "kahpu",
+          "sister": "ihiu",
+          "cognateset_id": "bone-151"
+        },
+        {
+          "concept": "breast",
+          "chamicuro": "teni",
+          "sister": "tsini",
+          "cognateset_id": "breast-257"
+        }
+      ]
+    },
+    {
+      "language_id": "Apurina",
+      "name": "Apurinã",
+      "glottocode": "apur1254",
+      "iso639_3": "apu",
+      "country": "",
+      "shared_cognates": 33,
+      "chamicuro_overlap_pct": 48.53,
+      "jaccard_similarity": 0.3173,
+      "mean_norm_levenshtein_on_cognates": 0.7613,
+      "sample_cognate_pairs": [
+        {
+          "concept": "belly",
+          "chamicuro": "syeʔki",
+          "sister": "tikaka",
+          "cognateset_id": "belly-247"
+        },
+        {
+          "concept": "black",
+          "chamicuro": "kosewa",
+          "sister": "pomama-",
+          "cognateset_id": "black-578"
+        },
+        {
+          "concept": "blood",
+          "chamicuro": "iila",
+          "sister": "erẽka",
+          "cognateset_id": "blood-148"
+        },
+        {
+          "concept": "bone",
+          "chamicuro": "kahpu",
+          "sister": "apɨ",
+          "cognateset_id": "bone-151"
+        },
+        {
+          "concept": "breast",
+          "chamicuro": "teni",
+          "sister": "tenɨ",
+          "cognateset_id": "breast-257"
+        }
+      ]
+    },
+    {
+      "language_id": "Parecis",
+      "name": "Parecís",
+      "glottocode": "pare1272",
+      "iso639_3": "pab",
+      "country": "",
+      "shared_cognates": 32,
+      "chamicuro_overlap_pct": 47.06,
+      "jaccard_similarity": 0.3048,
+      "mean_norm_levenshtein_on_cognates": 0.7955,
+      "sample_cognate_pairs": [
+        {
+          "concept": "belly",
+          "chamicuro": "syeʔki",
+          "sister": "itjako",
+          "cognateset_id": "belly-247"
+        },
+        {
+          "concept": "black",
+          "chamicuro": "kosewa",
+          "sister": "kere",
+          "cognateset_id": "black-578"
+        },
+        {
+          "concept": "blood",
+          "chamicuro": "iila",
+          "sister": "itimalaʃa",
+          "cognateset_id": "blood-148"
+        },
+        {
+          "concept": "bone",
+          "chamicuro": "kahpu",
+          "sister": "enahe",
+          "cognateset_id": "bone-151"
+        },
+        {
+          "concept": "breast",
+          "chamicuro": "teni",
+          "sister": "etotone",
+          "cognateset_id": "breast-257"
+        }
+      ]
+    },
+    {
+      "language_id": "Bare",
+      "name": "Baré",
+      "glottocode": "bare1276",
+      "iso639_3": "bae",
+      "country": "",
+      "shared_cognates": 32,
+      "chamicuro_overlap_pct": 47.06,
+      "jaccard_similarity": 0.3048,
+      "mean_norm_levenshtein_on_cognates": 0.821,
+      "sample_cognate_pairs": [
+        {
+          "concept": "all",
+          "chamicuro": "tiliʃika",
+          "sister": "waɻa",
+          "cognateset_id": "all-31"
+        },
+        {
+          "concept": "black",
+          "chamicuro": "kosewa",
+          "sister": "t’ai-ni",
+          "cognateset_id": "black-578"
+        },
+        {
+          "concept": "blood",
+          "chamicuro": "iila",
+          "sister": "hi",
+          "cognateset_id": "blood-148"
+        },
+        {
+          "concept": "bone",
+          "chamicuro": "kahpu",
+          "sister": "abihi",
+          "cognateset_id": "bone-151"
+        },
+        {
+          "concept": "breast",
+          "chamicuro": "teni",
+          "sister": "dini",
+          "cognateset_id": "breast-257"
+        }
+      ]
+    },
+    {
+      "language_id": "Wapishana",
+      "name": "Wapishana",
+      "glottocode": "wapi1253",
+      "iso639_3": "wap",
+      "country": "",
+      "shared_cognates": 32,
+      "chamicuro_overlap_pct": 47.06,
+      "jaccard_similarity": 0.3048,
+      "mean_norm_levenshtein_on_cognates": 0.8647,
+      "sample_cognate_pairs": [
+        {
+          "concept": "all",
+          "chamicuro": "tiliʃika",
+          "sister": "ipai",
+          "cognateset_id": "all-31"
+        },
+        {
+          "concept": "blood",
+          "chamicuro": "iila",
+          "sister": "iʐaj",
+          "cognateset_id": "blood-148"
+        },
+        {
+          "concept": "bone",
+          "chamicuro": "kahpu",
+          "sister": "niwaʔɨ",
+          "cognateset_id": "bone-151"
+        },
+        {
+          "concept": "breast",
+          "chamicuro": "teni",
+          "sister": "ɖɨnɨj",
+          "cognateset_id": "breast-257"
+        },
+        {
+          "concept": "ear",
+          "chamicuro": "tʃayi",
+          "sister": "thaini",
+          "cognateset_id": "ear-194"
+        }
+      ]
+    },
+    {
+      "language_id": "Lokono",
+      "name": "Lokono",
+      "glottocode": "araw1276",
+      "iso639_3": "arw",
+      "country": "",
+      "shared_cognates": 31,
+      "chamicuro_overlap_pct": 45.59,
+      "jaccard_similarity": 0.2952,
+      "mean_norm_levenshtein_on_cognates": 0.8457,
+      "sample_cognate_pairs": [
+        {
+          "concept": "all",
+          "chamicuro": "tiliʃika",
+          "sister": "haɽan",
+          "cognateset_id": "all-31"
+        },
+        {
+          "concept": "black",
+          "chamicuro": "kosewa",
+          "sister": "kharemen",
+          "cognateset_id": "black-578"
+        },
+        {
+          "concept": "blood",
+          "chamicuro": "iila",
+          "sister": "ɨthɨ",
+          "cognateset_id": "blood-148"
+        },
+        {
+          "concept": "bone",
+          "chamicuro": "kahpu",
+          "sister": "aboraha",
+          "cognateset_id": "bone-151"
+        },
+        {
+          "concept": "breast",
+          "chamicuro": "teni",
+          "sister": "dlo",
+          "cognateset_id": "breast-257"
+        }
+      ]
+    },
+    {
+      "language_id": "Inapari",
+      "name": "Iñapari",
+      "glottocode": "inap1243",
+      "iso639_3": "inp",
+      "country": "",
+      "shared_cognates": 30,
+      "chamicuro_overlap_pct": 44.12,
+      "jaccard_similarity": 0.2804,
+      "mean_norm_levenshtein_on_cognates": 0.8264,
+      "sample_cognate_pairs": [
+        {
+          "concept": "all",
+          "chamicuro": "tiliʃika",
+          "sister": "puʔã́́ã́tʃi",
+          "cognateset_id": "all-31"
+        },
+        {
+          "concept": "black",
+          "chamicuro": "kosewa",
+          "sister": "ahɨrɨ́",
+          "cognateset_id": "black-578"
+        },
+        {
+          "concept": "blood",
+          "chamicuro": "iila",
+          "sister": "ɨrááti",
+          "cognateset_id": "blood-148"
+        },
+        {
+          "concept": "bone",
+          "chamicuro": "kahpu",
+          "sister": "apɨtí",
+          "cognateset_id": "bone-151"
+        },
+        {
+          "concept": "breast",
+          "chamicuro": "teni",
+          "sister": "tʃiniáwati",
+          "cognateset_id": "breast-257"
+        }
+      ]
+    },
+    {
+      "language_id": "Yucuna",
+      "name": "Yucuna",
+      "glottocode": "yucu1253",
+      "iso639_3": "ycn",
+      "country": "",
+      "shared_cognates": 29,
+      "chamicuro_overlap_pct": 42.65,
+      "jaccard_similarity": 0.2685,
+      "mean_norm_levenshtein_on_cognates": 0.7802,
+      "sample_cognate_pairs": [
+        {
+          "concept": "all",
+          "chamicuro": "tiliʃika",
+          "sister": "piyukeha",
+          "cognateset_id": "all-31"
+        },
+        {
+          "concept": "black",
+          "chamicuro": "kosewa",
+          "sister": "kameni",
+          "cognateset_id": "black-578"
+        },
+        {
+          "concept": "blood",
+          "chamicuro": "iila",
+          "sister": "rirami",
+          "cognateset_id": "blood-148"
+        },
+        {
+          "concept": "bone",
+          "chamicuro": "kahpu",
+          "sister": "aphinahe",
+          "cognateset_id": "bone-151"
+        },
+        {
+          "concept": "breast",
+          "chamicuro": "teni",
+          "sister": "ritʃuʔutʃure",
+          "cognateset_id": "breast-257"
+        }
+      ]
+    },
+    {
+      "language_id": "Cabiyari",
+      "name": "Cabiyarí",
+      "glottocode": "cabi1241",
+      "iso639_3": "cbb",
+      "country": "",
+      "shared_cognates": 29,
+      "chamicuro_overlap_pct": 42.65,
+      "jaccard_similarity": 0.2736,
+      "mean_norm_levenshtein_on_cognates": 0.7862,
+      "sample_cognate_pairs": [
+        {
+          "concept": "all",
+          "chamicuro": "tiliʃika",
+          "sister": "puʔti",
+          "cognateset_id": "all-31"
+        },
+        {
+          "concept": "black",
+          "chamicuro": "kosewa",
+          "sister": "kewere-ri",
+          "cognateset_id": "black-578"
+        },
+        {
+          "concept": "blood",
+          "chamicuro": "iila",
+          "sister": "-iʔira",
+          "cognateset_id": "blood-148"
+        },
+        {
+          "concept": "bone",
+          "chamicuro": "kahpu",
+          "sister": "-api",
+          "cognateset_id": "bone-151"
+        },
+        {
+          "concept": "breast",
+          "chamicuro": "teni",
+          "sister": "-yi",
+          "cognateset_id": "breast-257"
+        }
+      ]
+    },
+    {
+      "language_id": "Xiriana",
+      "name": "Xiriâna",
+      "glottocode": "xiri1243",
+      "iso639_3": "xir",
+      "country": "",
+      "shared_cognates": 29,
+      "chamicuro_overlap_pct": 42.65,
+      "jaccard_similarity": 0.2788,
+      "mean_norm_levenshtein_on_cognates": 0.8114,
+      "sample_cognate_pairs": [
+        {
+          "concept": "blood",
+          "chamicuro": "iila",
+          "sister": "-hɨɻa",
+          "cognateset_id": "blood-148"
+        },
+        {
+          "concept": "bone",
+          "chamicuro": "kahpu",
+          "sister": "naːbe",
+          "cognateset_id": "bone-151"
+        },
+        {
+          "concept": "breast",
+          "chamicuro": "teni",
+          "sister": "-tɨnɨmada",
+          "cognateset_id": "breast-257"
+        },
+        {
+          "concept": "cold",
+          "chamicuro": "meʔsawa",
+          "sister": "betawa",
+          "cognateset_id": "cold-615"
+        },
+        {
+          "concept": "ear",
+          "chamicuro": "tʃayi",
+          "sister": "-cini",
+          "cognateset_id": "ear-194"
+        }
+      ]
+    },
+    {
+      "language_id": "Baure",
+      "name": "Baure",
+      "glottocode": "baur1253",
+      "iso639_3": "brg",
+      "country": "",
+      "shared_cognates": 29,
+      "chamicuro_overlap_pct": 42.65,
+      "jaccard_similarity": 0.271,
+      "mean_norm_levenshtein_on_cognates": 0.8184,
+      "sample_cognate_pairs": [
+        {
+          "concept": "belly",
+          "chamicuro": "syeʔki",
+          "sister": "heki",
+          "cognateset_id": "belly-247"
+        },
+        {
+          "concept": "big",
+          "chamicuro": "ʂohta",
+          "sister": "tʃonok",
+          "cognateset_id": "big-56"
+        },
+        {
+          "concept": "blood",
+          "chamicuro": "iila",
+          "sister": "iti",
+          "cognateset_id": "blood-148"
+        },
+        {
+          "concept": "bone",
+          "chamicuro": "kahpu",
+          "sister": "nop",
+          "cognateset_id": "bone-151"
+        },
+        {
+          "concept": "ear",
+          "chamicuro": "tʃayi",
+          "sister": "tʃokon",
+          "cognateset_id": "ear-194"
+        }
+      ]
+    },
+    {
+      "language_id": "Yine",
+      "name": "Yine",
+      "glottocode": "yine1238",
+      "iso639_3": "pib",
+      "country": "",
+      "shared_cognates": 29,
+      "chamicuro_overlap_pct": 42.65,
+      "jaccard_similarity": 0.2685,
+      "mean_norm_levenshtein_on_cognates": 0.8267,
+      "sample_cognate_pairs": [
+        {
+          "concept": "all",
+          "chamicuro": "tiliʃika",
+          "sister": "psolɨko",
+          "cognateset_id": "all-31"
+        },
+        {
+          "concept": "ash",
+          "chamicuro": "kahtʃihpe",
+          "sister": "tʃitʃi_pagi",
+          "cognateset_id": "ash-292"
+        },
+        {
+          "concept": "black",
+          "chamicuro": "kosewa",
+          "sister": "ksahirɨ",
+          "cognateset_id": "black-578"
+        },
+        {
+          "concept": "blood",
+          "chamicuro": "iila",
+          "sister": "grantʃi",
+          "cognateset_id": "blood-148"
+        },
+        {
+          "concept": "bone",
+          "chamicuro": "kahpu",
+          "sister": "gaptʃi",
+          "cognateset_id": "bone-151"
+        }
+      ]
+    }
+  ],
+  "sample_unique_chamicuro_innovations": [
+    {
+      "concept": "rain",
+      "form": "keeni",
+      "cognateset_id": "rain-473"
+    }
+  ]
+}

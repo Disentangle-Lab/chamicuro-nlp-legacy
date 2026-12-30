@@ -1,0 +1,27 @@
+{
+  "pampa_hermosa": {
+    "train_doc_ids": [
+      "arawakan_pronouns_seed",
+      "parker1987_ccp21_title",
+      "parker1999_tense_articles",
+      "parker2010_exhaustive_o_z",
+      "parker2010_nouns_stem_b2",
+      "parker2010_nouns_stem_b3",
+      "parker2010_verbs_stem_b0",
+      "parker2010_verbs_stem_b1",
+      "parker2010_verbs_stem_b2",
+      "walker2011_animals_plants",
+      "walker2011_body_parts",
+      "walker2011_nature_cosmos",
+      "walker2011_pronouns_function",
+      "walker2011_qualities_misc"
+    ],
+    "test_doc_ids": [
+      "parker2010_exhaustive_a_f",
+      "parker2010_exhaustive_g_n",
+      "parker2010_nouns_stem_b0",
+      "parker2010_nouns_stem_b1",
+      "parker2010_verbs_stem_b3"
+    ]
+  }
+}

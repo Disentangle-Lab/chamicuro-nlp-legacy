@@ -1,0 +1,4 @@
+ID,Language_ID,Primary_Text,Analyzed_Word,Gloss,Translated_Text,Translation_ES,Source
+CCC-SEED-0004,chamicuro,p-aškalaʔt-is=na čamálo,p-aʃkalaʔt-is=na tʃamalo,2-kill-2PL=DET.NPST bat,You (pl.) are killing the bat.,Ustedes están matando al murciélago.,seed_verified_grammar
+CCC-SEED-0005,chamicuro,p-aškalaʔt-is=ka čamálo,p-aʃkalaʔt-is=ka tʃamalo,2-kill-2PL=DET.PST bat,You (pl.) killed the bat.,Ustedes mataron al murciélago.,seed_verified_grammar
+CCC-SEED-0009,chamicuro,kana acha'taka ijnachale kana chamekolo,ka=na atʃaʔtaka ihnatʃale ka=na tʃamekolo,DET.PST=DET.NPST word.PL story.PL DET.PST=DET.NPST Chamicuro,Chamicuro vocabulary and texts,Vocabulario y textos chamicuro,seed_verified_grammar

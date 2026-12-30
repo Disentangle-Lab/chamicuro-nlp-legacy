@@ -1,0 +1,215 @@
+{
+  "language": "ccc",
+  "glottocode": "cham1318",
+  "version": "0.1.0",
+  "records": [
+    {
+      "record_id": "PARKER1999-EX01",
+      "provenance": {
+        "source_id": "PARKER1999-LANG-01",
+        "work": "Parker, Steve (1999), On the behavior of definite articles in Chamicuro, Language 75(3): 552-562",
+        "edition_year": 1999,
+        "page": "p. 553",
+        "textual_section": "Tense-marked definite articles (non-past)",
+        "textual_unit_id": "parker1999_definite_articles",
+        "line_number": 1,
+        "philological_notes": "Demonstrates non-past definite article clitic =na contrasting with past =ka (also cited in Nordlinger & Sadler 2004).",
+        "editorial_certainty": "high"
+      },
+      "split": "train",
+      "text_ccc_raw": "p-aškalaʔt-is=na čamálo",
+      "text_ccc_ipa": "p-aʃkalaʔt-is=na tʃamalo",
+      "text_ccc_practical": "p-ashkala't-is=na chamalo",
+      "tokens": [
+        {
+          "surface_raw": "p-aškalaʔt-is=na",
+          "surface_ipa": "p-aʃkalaʔt-is=na",
+          "surface_practical": "p-ashkala't-is=na",
+          "morphemes": ["p", "aʃkalaʔt", "is", "na"],
+          "gloss_en": ["2", "kill", "2PL", "DET.NPST"],
+          "gloss_es": ["2", "matar", "2PL", "DET.NPST"],
+          "pos": "VERB",
+          "loanword_source": null
+        },
+        {
+          "surface_raw": "čamálo",
+          "surface_ipa": "tʃamalo",
+          "surface_practical": "chamalo",
+          "morphemes": ["tʃamalo"],
+          "gloss_en": ["bat"],
+          "gloss_es": ["murciélago"],
+          "pos": "NOUN",
+          "loanword_source": null
+        }
+      ],
+      "translation_es": "Ustedes están matando al murciélago.",
+      "translation_en": "You (pl.) are killing the bat."
+    },
+    {
+      "record_id": "PARKER1999-EX02",
+      "provenance": {
+        "source_id": "PARKER1999-LANG-02",
+        "work": "Parker, Steve (1999), On the behavior of definite articles in Chamicuro, Language 75(3): 552-562",
+        "edition_year": 1999,
+        "page": "p. 553",
+        "textual_section": "Tense-marked definite articles (past)",
+        "textual_unit_id": "parker1999_definite_articles",
+        "line_number": 2,
+        "philological_notes": "Minimal pair with PARKER1999-EX01 illustrating past definite article clitic =ka.",
+        "editorial_certainty": "high"
+      },
+      "split": "train",
+      "text_ccc_raw": "p-aškalaʔt-is=ka čamálo",
+      "text_ccc_ipa": "p-aʃkalaʔt-is=ka tʃamalo",
+      "text_ccc_practical": "p-ashkala't-is=ka chamalo",
+      "tokens": [
+        {
+          "surface_raw": "p-aškalaʔt-is=ka",
+          "surface_ipa": "p-aʃkalaʔt-is=ka",
+          "surface_practical": "p-ashkala't-is=ka",
+          "morphemes": ["p", "aʃkalaʔt", "is", "ka"],
+          "gloss_en": ["2", "kill", "2PL", "DET.PST"],
+          "gloss_es": ["2", "matar", "2PL", "DET.PST"],
+          "pos": "VERB",
+          "loanword_source": null
+        },
+        {
+          "surface_raw": "čamálo",
+          "surface_ipa": "tʃamalo",
+          "surface_practical": "chamalo",
+          "morphemes": ["tʃamalo"],
+          "gloss_en": ["bat"],
+          "gloss_es": ["murciélago"],
+          "pos": "NOUN",
+          "loanword_source": null
+        }
+      ],
+      "translation_es": "Ustedes mataron al murciélago.",
+      "translation_en": "You (pl.) killed the bat."
+    },
+    {
+      "record_id": "PARKER1987-TITLE-01",
+      "provenance": {
+        "source_id": "PARKER1987-CCP21-01",
+        "work": "Parker, Stephen G., Gregorio Orbe Caro & Alfonso Patow Chota (1987), Kana acha'taka ijnachale kana chamekolo (CCP 21, SIL Peru)",
+        "edition_year": 1987,
+        "page": "title page",
+        "textual_section": "Book title (Chamicuro autonym and lexicon/texts)",
+        "textual_unit_id": "parker1987_ccp21_title",
+        "line_number": 1,
+        "philological_notes": "Traditional title of the SIL Peru vocabulary and texts collection in Chamicuro practical orthography.",
+        "editorial_certainty": "high"
+      },
+      "split": "validation",
+      "text_ccc_raw": "kana acha'taka ijnachale kana chamekolo",
+      "text_ccc_ipa": "kana atʃaʔtaka ihnatʃale kana tʃamekolo",
+      "text_ccc_practical": "kana acha'taka ijnachale kana chamekolo",
+      "tokens": [
+        {
+          "surface_raw": "kana",
+          "surface_ipa": "kana",
+          "surface_practical": "kana",
+          "morphemes": ["ka", "na"],
+          "gloss_en": ["DET.PST", "DET.NPST"],
+          "gloss_es": ["DET.PST", "DET.NPST"],
+          "pos": "DET",
+          "loanword_source": null
+        },
+        {
+          "surface_raw": "acha'taka",
+          "surface_ipa": "atʃaʔtaka",
+          "surface_practical": "acha'taka",
+          "morphemes": ["atʃaʔtaka"],
+          "gloss_en": ["word.PL"],
+          "gloss_es": ["palabras"],
+          "pos": "NOUN",
+          "loanword_source": null
+        },
+        {
+          "surface_raw": "ijnachale",
+          "surface_ipa": "ihnatʃale",
+          "surface_practical": "ijnachale",
+          "morphemes": ["ihnatʃale"],
+          "gloss_en": ["story.PL"],
+          "gloss_es": ["textos"],
+          "pos": "NOUN",
+          "loanword_source": null
+        },
+        {
+          "surface_raw": "kana",
+          "surface_ipa": "kana",
+          "surface_practical": "kana",
+          "morphemes": ["ka", "na"],
+          "gloss_en": ["DET.PST", "DET.NPST"],
+          "gloss_es": ["DET.PST", "DET.NPST"],
+          "pos": "DET",
+          "loanword_source": null
+        },
+        {
+          "surface_raw": "chamekolo",
+          "surface_ipa": "tʃamekolo",
+          "surface_practical": "chamekolo",
+          "morphemes": ["tʃamekolo"],
+          "gloss_en": ["Chamicuro"],
+          "gloss_es": ["chamicuro"],
+          "pos": "PROPN",
+          "loanword_source": null
+        }
+      ],
+      "translation_es": "Vocabulario y textos chamicuro.",
+      "translation_en": "Chamicuro vocabulary and texts."
+    },
+    {
+      "record_id": "WALKER2011-PRON-01",
+      "provenance": {
+        "source_id": "WALKER2011-ARW-01",
+        "work": "Walker, Robert S. & Lincoln A. Ribeiro (2011), Bayesian phylogeography of the Arawak expansion, Proc. R. Soc. B (CLDF lexibank/walkerarawakan)",
+        "edition_year": 2011,
+        "page": "items 1_i, 2_you, 3_we",
+        "textual_section": "Core independent personal pronouns",
+        "textual_unit_id": "walker2011_pronouns",
+        "line_number": 1,
+        "philological_notes": "Independent pronouns show pan-Arawakan person prefixes u- (1SG), pi- (2SG), a- (1PL) attached to the pronominal base -ʔti.",
+        "editorial_certainty": "high"
+      },
+      "split": "test",
+      "text_ccc_raw": "uʔti piʔti aʔti",
+      "text_ccc_ipa": "uʔti piʔti aʔti",
+      "text_ccc_practical": "u'ti pi'ti a'ti",
+      "tokens": [
+        {
+          "surface_raw": "uʔti",
+          "surface_ipa": "uʔti",
+          "surface_practical": "u'ti",
+          "morphemes": ["u", "ʔti"],
+          "gloss_en": ["1SG", "PRON"],
+          "gloss_es": ["1SG", "PRON"],
+          "pos": "PRON",
+          "loanword_source": null
+        },
+        {
+          "surface_raw": "piʔti",
+          "surface_ipa": "piʔti",
+          "surface_practical": "pi'ti",
+          "morphemes": ["pi", "ʔti"],
+          "gloss_en": ["2SG", "PRON"],
+          "gloss_es": ["2SG", "PRON"],
+          "pos": "PRON",
+          "loanword_source": null
+        },
+        {
+          "surface_raw": "aʔti",
+          "surface_ipa": "aʔti",
+          "surface_practical": "a'ti",
+          "morphemes": ["a", "ʔti"],
+          "gloss_en": ["1PL", "PRON"],
+          "gloss_es": ["1PL", "PRON"],
+          "pos": "PRON",
+          "loanword_source": null
+        }
+      ],
+      "translation_es": "Yo, tú, nosotros.",
+      "translation_en": "I, you (sg.), we."
+    }
+  ]
+}

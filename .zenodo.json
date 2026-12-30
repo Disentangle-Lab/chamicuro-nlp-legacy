@@ -1,0 +1,37 @@
+{
+  "title": "Chamicuro NLP Legacy: Open Comparative Lexicon, Leipzig IGT, Typological Profile, and Persistent KV-Caching Grammar Engine for Chamicuro (ISO 639-3: ccc)",
+  "upload_type": "dataset",
+  "description": "Reproducible computational linguistics pipeline, open Hugging Face dataset (comparative Arawakan lexicon, Leipzig IGT corpus, Grambank/SAILS typological profile), multi-source orthography-to-IPA normalizer, and persistent KV-Caching grammar engine for Chamicuro (ISO 639-3: ccc, Glottocode: cham1318), a dormant Arawakan language of the Peruvian Amazon (Pampa Hermosa, Loreto).",
+  "creators": [
+    {
+      "name": "Contreras, Maria",
+      "affiliation": "Disentangle Lab",
+      "orcid": "0009-0003-0749-4971"
+    }
+  ],
+  "keywords": [
+    "Chamicuro",
+    "Arawakan languages",
+    "Amazonian languages",
+    "Computational linguistics",
+    "Low-resource NLP",
+    "Interlinear Glossed Text",
+    "Historical linguistics",
+    "KV Caching",
+    "Hugging Face Datasets"
+  ],
+  "license": "cc-by-sa-4.0",
+  "access_right": "open",
+  "related_identifiers": [
+    {
+      "identifier": "https://huggingface.co/datasets/makitty/chamicuro-nlp-legacy",
+      "relation": "isSupplementedBy",
+      "scheme": "url"
+    },
+    {
+      "identifier": "https://github.com/Disentangle-Lab/chamicuro-nlp-legacy",
+      "relation": "isSupplementTo",
+      "scheme": "url"
+    }
+  ]
+}

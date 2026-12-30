@@ -1,0 +1,109 @@
+ID,Language_ID,Value,Form,Morph_Seg,Gloss,Translation_EN,Translation_ES,Cognateset_ID,Source
+CCC-SEED-0001,chamicuro,p-aškalaʔt-is=na,paʃkalaʔtisna,p-aʃkalaʔt-is=na,2-kill-2PL=DET.NPST,you (pl.) are killing (the...),ustedes matan (al...),,seed_verified_grammar
+CCC-SEED-0002,chamicuro,p-aškalaʔt-is=ka,paʃkalaʔtiska,p-aʃkalaʔt-is=ka,2-kill-2PL=DET.PST,you (pl.) killed (the...),ustedes mataron (al...),,seed_verified_grammar
+CCC-SEED-0003,chamicuro,čamálo,tʃamalo,tʃamalo,bat,bat,murciélago,,seed_verified_grammar
+CCC-SEED-0006,chamicuro,chamekolo,tʃamekolo,tʃamekolo,Chamicuro,Chamicuro,chamicuro,,seed_verified_grammar
+CCC-SEED-0007,chamicuro,acha'taka,atʃaʔtaka,atʃaʔtaka,word.PL,words / vocabulary,palabras / vocabulario,,seed_verified_grammar
+CCC-SEED-0008,chamicuro,ijnachale,ihnatʃale,ihnatʃale,story.PL,texts / stories,textos / relatos,,seed_verified_grammar
+CCC-SEED-0010,chamicuro,uʔti,uʔti,u-ʔti,1SG-PRON,I,yo,,seed_verified_grammar
+CCC-SEED-0011,chamicuro,piʔti,piʔti,pi-ʔti,2SG-PRON,you (sg.),tú,,seed_verified_grammar
+CCC-SEED-0012,chamicuro,aʔti,aʔti,a-ʔti,1PL-PRON,we,nosotros,,seed_verified_grammar
+CCC-WALKER-1_I,chamicuro,uʔti,uʔti,u-ʔti,1SG-PRON,I,,,walker_arawakan_2011
+CCC-WALKER-2_YOU,chamicuro,piʔti,piʔti,pi-ʔti,2SG-PRON,you,,you-2,walker_arawakan_2011
+CCC-WALKER-3_WE,chamicuro,aʔti,aʔti,a-ʔti,1PL-PRON,we,,we-3,walker_arawakan_2011
+CCC-WALKER-4_THIS,chamicuro,aneʔye,aneʔje,aneʔje,THIS,this,,this-5,walker_arawakan_2011
+CCC-WALKER-5_THAT,chamicuro,maʃala,maʃala,maʃala,THAT,that,,that-12,walker_arawakan_2011
+CCC-WALKER-7_WHO,chamicuro,naʔʃanana,naʔʃanana,naʔʃanana,WHO?,who?,,,walker_arawakan_2011
+CCC-WALKER-8_NOT,chamicuro,kala,kala,kala,NOT,not,,not-24,walker_arawakan_2011
+CCC-WALKER-9_ALL,chamicuro,tiliʃika,tiliʃika,tiliʃika,ALL,all,,all-31,walker_arawakan_2011
+CCC-WALKER-10_MANY,chamicuro,maʔʃa,maʔʃa,maʔʃa,MANY,many,,,walker_arawakan_2011
+CCC-WALKER-11_ONE,chamicuro,palaka,palaka,palaka,ONE,one,,one-44,walker_arawakan_2011
+CCC-WALKER-12_TWO,chamicuro,maʔpohta,maʔpohta,maʔpohta,TWO,two,,two-49,walker_arawakan_2011
+CCC-WALKER-13_BIG,chamicuro,ʂohta,ʂohta,ʂohta,BIG,big,,big-56,walker_arawakan_2011
+CCC-WALKER-14_LONG,chamicuro,plawa,plawa,plawa,LONG,long,,long-63,walker_arawakan_2011
+CCC-WALKER-15_SMALL,chamicuro,naʔyehtʃoma,naʔjehtʃoma,naʔjehtʃoma,SMALL,small,,small-71,walker_arawakan_2011
+CCC-WALKER-16_WOMAN,chamicuro,molota,molota,molota,WOMAN,woman,,woman-77,walker_arawakan_2011
+CCC-WALKER-17_MAN,chamicuro,yelna,jelna,jelna,MAN,man,,man-80,walker_arawakan_2011
+CCC-WALKER-18_CHILD,chamicuro,meploneye,meploneje,meploneje,CHILD,child,,child-84,walker_arawakan_2011
+CCC-WALKER-19_FISH,chamicuro,awatʃi,awatʃi,awatʃi,FISH,fish,,fish-90,walker_arawakan_2011
+CCC-WALKER-20_BIRD,chamicuro,tʃisti,tʃisti,tʃisti,BIRD,bird,,,walker_arawakan_2011
+CCC-WALKER-21_DOG,chamicuro,maʔnali,maʔnali,maʔnali,DOG,dog,,dog-99,walker_arawakan_2011
+CCC-WALKER-22_LOUSE,chamicuro,nihpa,nihpa,nihpa,LOUSE,louse,,louse-111,walker_arawakan_2011
+CCC-WALKER-23_TREE,chamicuro,tʃenaʔto,tʃenaʔto,tʃenaʔto,TREE,tree,,tree-115,walker_arawakan_2011
+CCC-WALKER-24_SEED,chamicuro,ihki,ihki,ihki,SEED,seed,,seed-121,walker_arawakan_2011
+CCC-WALKER-25_LEAF,chamicuro,tʃihpana,tʃihpana,tʃihpana,LEAF,leaf,,leaf-123,walker_arawakan_2011
+CCC-WALKER-26_ROOT,chamicuro,ihtiʃi,ihtiʃi,ihtiʃi,ROOT,root,,root-130,walker_arawakan_2011
+CCC-WALKER-27_BARKOFTREE,chamicuro,ihʂopa,ihʂopa,ihʂopa,BARK_OF_TREE,bark of tree,,,walker_arawakan_2011
+CCC-WALKER-28_SKIN,chamicuro,ʂama,ʂama,ʂama,SKIN,skin,,skin-142,walker_arawakan_2011
+CCC-WALKER-29_FLESHMEAT,chamicuro,pekano,pekano,pekano,FLESH/MEAT,flesh/meat,,,walker_arawakan_2011
+CCC-WALKER-30_BLOOD,chamicuro,iila,iila,iila,BLOOD,blood,,blood-148,walker_arawakan_2011
+CCC-WALKER-31_BONE,chamicuro,kahpu,kahpu,kahpu,BONE,bone,,bone-151,walker_arawakan_2011
+CCC-WALKER-32_EGG,chamicuro,welo,welo,welo,EGG,egg,,egg-159,walker_arawakan_2011
+CCC-WALKER-33_FATGREASE,chamicuro,wuhsi,wuhsi,wuhsi,FAT/GREASE,fat/grease,,,walker_arawakan_2011
+CCC-WALKER-34_HORN,chamicuro,tʂepa,tʂepa,tʂepa,HORN,horn,,horn-177,walker_arawakan_2011
+CCC-WALKER-35_TAIL,chamicuro,wiʃi,wiʃi,wiʃi,TAIL,tail,,tail-180,walker_arawakan_2011
+CCC-WALKER-36_FEATHER,chamicuro,pwaye,pwaje,pwaje,FEATHER,feather,,feather-182,walker_arawakan_2011
+CCC-WALKER-37_HAIR,chamicuro,ʃenu,ʃenu,ʃenu,HAIR,hair,,hair-188,walker_arawakan_2011
+CCC-WALKER-38_HEAD,chamicuro,kaʃki,kaʃki,kaʃki,HEAD,head,,head-191,walker_arawakan_2011
+CCC-WALKER-39_EAR,chamicuro,tʃayi,tʃaji,tʃaji,EAR,ear,,ear-194,walker_arawakan_2011
+CCC-WALKER-40_EYE,chamicuro,ohki,ohki,ohki,EYE,eye,,eye-199,walker_arawakan_2011
+CCC-WALKER-41_NOSE,chamicuro,kulu,kulu,kulu,NOSE,nose,,nose-201,walker_arawakan_2011
+CCC-WALKER-42_MOUTH,chamicuro,awana,awana,awana,MOUTH,mouth,,mouth-208,walker_arawakan_2011
+CCC-WALKER-43_TOOTH,chamicuro,ahsi,ahsi,ahsi,TOOTH,tooth,,tooth-214,walker_arawakan_2011
+CCC-WALKER-44_TONGUE,chamicuro,menu,menu,menu,TONGUE,tongue,,tongue-220,walker_arawakan_2011
+CCC-WALKER-45_NAIL,chamicuro,uʃto,uʃto,uʃto,NAIL,nail,,nail-223,walker_arawakan_2011
+CCC-WALKER-46_FOOT,chamicuro,kuhtu,kuhtu,kuhtu,FOOT,foot,,foot-227,walker_arawakan_2011
+CCC-WALKER-47_KNEE,chamicuro,meloʔti,meloʔti,meloʔti,KNEE,knee,,knee-235,walker_arawakan_2011
+CCC-WALKER-48_HAND,chamicuro,ʃihpa,ʃihpa,ʃihpa,HAND,hand,,hand-237,walker_arawakan_2011
+CCC-WALKER-49_BELLY,chamicuro,syeʔki,sjeʔki,sjeʔki,BELLY,belly,,belly-247,walker_arawakan_2011
+CCC-WALKER-50_NECK,chamicuro,ʂano,ʂano,ʂano,NECK,neck,,neck-252,walker_arawakan_2011
+CCC-WALKER-51_BREAST,chamicuro,teni,teni,teni,BREAST,breast,,breast-257,walker_arawakan_2011
+CCC-WALKER-52_HEART,chamicuro,ahkeloki,ahkeloki,ahkeloki,HEART,heart,,heart-261,walker_arawakan_2011
+CCC-WALKER-53_LIVER,chamicuro,ohpana,ohpana,ohpana,LIVER,liver,,liver-266,walker_arawakan_2011
+CCC-WALKER-54_TODRINK,chamicuro,ilahpi,ilahpi,ilahpi,TO_DRINK,to drink,,,walker_arawakan_2011
+CCC-WALKER-55_TOEAT,chamicuro,unukne,unukne,unukne,TO_EAT,to eat,,,walker_arawakan_2011
+CCC-WALKER-56_TOBITE,chamicuro,ikeʃi,ikeʃi,ikeʃi,TO_BITE,to bite,,,walker_arawakan_2011
+CCC-WALKER-57_TOSEE,chamicuro,unisi,unisi,unisi,TO_SEE,to see,,,walker_arawakan_2011
+CCC-WALKER-58_TOHEAR,chamicuro,ukeʔmi,ukeʔmi,ukeʔmi,TO_HEAR,to hear,,,walker_arawakan_2011
+CCC-WALKER-59_TOKNOW,chamicuro,uʔtale,uʔtale,uʔtale,TO_KNOW,to know,,,walker_arawakan_2011
+CCC-WALKER-60_TOSLEEP,chamicuro,umaki,umaki,umaki,TO_SLEEP,to sleep,,,walker_arawakan_2011
+CCC-WALKER-61_TODIE,chamicuro,wuʃeleʔti,wuʃeleʔti,wuʃeleʔti,TO_DIE,to die,,,walker_arawakan_2011
+CCC-WALKER-62_TOKILL,chamicuro,waʂkalaʔti,waʂkalaʔti,waʂkalaʔti,TO_KILL,to kill,,,walker_arawakan_2011
+CCC-WALKER-63_TOSWIM,chamicuro,wasaʔti,wasaʔti,wasaʔti,TO_SWIM,to swim,,,walker_arawakan_2011
+CCC-WALKER-64_TOFLY,chamicuro,wasiski,wasiski,wasiski,TO_FLY,to fly,,,walker_arawakan_2011
+CCC-WALKER-65_TOWALK,chamicuro,uʔyeʔti,uʔjeʔti,uʔjeʔti,TO_WALK,to walk,,,walker_arawakan_2011
+CCC-WALKER-66_TOCOME,chamicuro,uneni,uneni,uneni,TO_COME,to come,,,walker_arawakan_2011
+CCC-WALKER-67_TOLIEDOWN,chamicuro,uʂolti,uʂolti,uʂolti,TO_LIE_DOWN,to lie down,,,walker_arawakan_2011
+CCC-WALKER-68_TOSITDOWN,chamicuro,ukoʔtʂomati,ukoʔtʂomati,ukoʔtʂomati,TO_SIT_DOWN,to sit down,,,walker_arawakan_2011
+CCC-WALKER-69_TOSTANDUP,chamicuro,aʃti,aʃti,aʃti,TO_STAND_UP,to stand up,,,walker_arawakan_2011
+CCC-WALKER-70_TOGIVE,chamicuro,woʔti,woʔti,woʔti,TO_GIVE,to give,,,walker_arawakan_2011
+CCC-WALKER-71_TOSAY,chamicuro,uhtoki,uhtoki,uhtoki,TO_SAY,to say,,,walker_arawakan_2011
+CCC-WALKER-72_SUN,chamicuro,moʔsohko,moʔsohko,moʔsohko,SUN,sun,,sun-443,walker_arawakan_2011
+CCC-WALKER-73_MOON,chamicuro,sokoli,sokoli,sokoli,MOON,moon,,moon-458,walker_arawakan_2011
+CCC-WALKER-74_STAR,chamicuro,katepulu,katepulu,katepulu,STAR,star,,star-460,walker_arawakan_2011
+CCC-WALKER-75_WATER,chamicuro,unihsa,unihsa,unihsa,WATER,water,,water-462,walker_arawakan_2011
+CCC-WALKER-76_RAIN,chamicuro,keeni,keeni,keeni,RAIN,rain,,rain-473,walker_arawakan_2011
+CCC-WALKER-77_STONE,chamicuro,tʃena,tʃena,tʃena,STONE,stone,,stone-478,walker_arawakan_2011
+CCC-WALKER-78_SAND,chamicuro,maʂkohpe,maʂkohpe,maʂkohpe,SAND,sand,,,walker_arawakan_2011
+CCC-WALKER-79_GROUNDEARTH,chamicuro,tʂihta,tʂihta,tʂihta,GROUND/EARTH,ground/earth,,,walker_arawakan_2011
+CCC-WALKER-80_CLOUD,chamicuro,polawaʔti,polawaʔti,polawaʔti,CLOUD,cloud,,cloud-516,walker_arawakan_2011
+CCC-WALKER-81_SMOKE,chamicuro,kawsa,kawsa,kawsa,SMOKE,smoke,,smoke-522,walker_arawakan_2011
+CCC-WALKER-82_FIRE,chamicuro,kahtʃi,kahtʃi,kahtʃi,FIRE,fire,,fire-531,walker_arawakan_2011
+CCC-WALKER-83_ASH,chamicuro,kahtʃihpe,kahtʃihpe,kahtʃihpe,ASH,ash,,ash-292,walker_arawakan_2011
+CCC-WALKER-84_TOBURN,chamicuro,itʃehki,itʃehki,itʃehki,TO_BURN,to burn,,,walker_arawakan_2011
+CCC-WALKER-85_PATHROAD,chamicuro,ahtini,ahtini,ahtini,PATH/ROAD,path/road,,,walker_arawakan_2011
+CCC-WALKER-86_MOUNTAIN,chamicuro,iʂuhkulu,iʂuhkulu,iʂuhkulu,MOUNTAIN,mountain,,,walker_arawakan_2011
+CCC-WALKER-87_RED,chamicuro,tʃeewa,tʃeewa,tʃeewa,RED,red,,red-550,walker_arawakan_2011
+CCC-WALKER-88_GREEN,chamicuro,ihsuʔpa,ihsuʔpa,ihsuʔpa,GREEN,green,,green-558,walker_arawakan_2011
+CCC-WALKER-89_YELLOW,chamicuro,kaʔtʃakamawa,kaʔtʃakamawa,kaʔtʃakamawa,YELLOW,yellow,,yellow-568,walker_arawakan_2011
+CCC-WALKER-90_WHITE,chamicuro,kamalawa,kamalawa,kamalawa,WHITE,white,,white-574,walker_arawakan_2011
+CCC-WALKER-91_BLACK,chamicuro,kosewa,kosewa,kosewa,BLACK,black,,black-578,walker_arawakan_2011
+CCC-WALKER-92_NIGHT,chamicuro,tʃpolyaye,tʃpoljaje,tʃpoljaje,NIGHT,night,,night-588,walker_arawakan_2011
+CCC-WALKER-93_WARMHOT,chamicuro,tʃpelo,tʃpelo,tʃpelo,WARM/HOT,warm/hot,,,walker_arawakan_2011
+CCC-WALKER-94_COLD,chamicuro,meʔsawa,meʔsawa,meʔsawa,COLD,cold,,cold-615,walker_arawakan_2011
+CCC-WALKER-95_FULL,chamicuro,siila,siila,siila,FULL,full,,full-630,walker_arawakan_2011
+CCC-WALKER-96_GOOD,chamicuro,pewa,pewa,pewa,GOOD,good,,good-640,walker_arawakan_2011
+CCC-WALKER-97_NEW,chamicuro,peswatalo,peswatalo,peswatalo,NEW,new,,new-657,walker_arawakan_2011
+CCC-WALKER-98_ROUND,chamicuro,naʔtepelehka,naʔtepelehka,naʔtepelehka,ROUND,round,,round-663,walker_arawakan_2011
+CCC-WALKER-99_DRY,chamicuro,poʃewa,poʃewa,poʃewa,DRY,dry,,dry-677,walker_arawakan_2011
+CCC-WALKER-100_NAME,chamicuro,uhsi,uhsi,uhsi,NAME,name,,name-687,walker_arawakan_2011

@@ -1,0 +1,476 @@
+{
+  "language": "ccc",
+  "glottocode": "cham1318",
+  "audit": {
+    "total_rows_scanned": 2433,
+    "single_word_candidates": 2276,
+    "locked_unique_variety_forms": 1372,
+    "polymorphemic_words": 903,
+    "monomorphemic_words": 469,
+    "duplicates_collapsed": 30,
+    "mismatch_or_unsegmented_excluded": 874,
+    "clitic_boundaries_total": 2,
+    "affix_boundaries_total": 1076
+  },
+  "strata_counts": {
+    "monomorphemic": 469,
+    "polymorphemic": 903,
+    "nouns_polymorphemic": 253,
+    "verbs_polymorphemic": 645
+  },
+  "monomorphemic": [
+    {
+      "tokenizer": "o200k_base",
+      "n_words": 469,
+      "fertility_mean": 5.6738,
+      "fertility_ci95": [
+        5.4456,
+        5.9083
+      ],
+      "tokens_per_char_mean": 0.5718,
+      "over_segmentation_rate": 0.9893
+    },
+    {
+      "tokenizer": "cl100k_base",
+      "n_words": 469,
+      "fertility_mean": 6.0554,
+      "fertility_ci95": [
+        5.8124,
+        6.3006
+      ],
+      "tokens_per_char_mean": 0.6053,
+      "over_segmentation_rate": 0.9957
+    },
+    {
+      "tokenizer": "xlm-roberta-base",
+      "n_words": 469,
+      "fertility_mean": 4.3539,
+      "fertility_ci95": [
+        4.2047,
+        4.5033
+      ],
+      "tokens_per_char_mean": 0.4438,
+      "over_segmentation_rate": 0.9872
+    },
+    {
+      "tokenizer": "google/mt5-base",
+      "n_words": 469,
+      "fertility_mean": 4.1706,
+      "fertility_ci95": [
+        4.0277,
+        4.3156
+      ],
+      "tokens_per_char_mean": 0.4277,
+      "over_segmentation_rate": 0.9851
+    },
+    {
+      "tokenizer": "Llamacha/pos_quechua",
+      "n_words": 469,
+      "fertility_mean": 5.4584,
+      "fertility_ci95": [
+        5.2473,
+        5.6738
+      ],
+      "tokens_per_char_mean": 0.5565,
+      "over_segmentation_rate": 0.9936
+    }
+  ],
+  "polymorphemic": [
+    {
+      "tokenizer": "o200k_base",
+      "n_words": 903,
+      "fertility_mean": 5.9225,
+      "fertility_ci95": [
+        5.7508,
+        6.0963
+      ],
+      "tokens_per_char_mean": 0.5769,
+      "mba_precision": 0.0641,
+      "mba_recall": 0.2644,
+      "mba_f1": 0.1032,
+      "clitic_recall": 0.5,
+      "affix_recall": 0.2639,
+      "random_matched_k_f1": 0.1931,
+      "delta_f1_over_chance": -0.0899,
+      "spearman_rho_tokens_morphemes": 0.0295,
+      "prefix_recall": 0.1798,
+      "suffix_recall": 0.4751,
+      "prefix_boundaries_total": 773,
+      "suffix_boundaries_total": 301
+    },
+    {
+      "tokenizer": "cl100k_base",
+      "n_words": 903,
+      "fertility_mean": 6.2935,
+      "fertility_ci95": [
+        6.1196,
+        6.4707
+      ],
+      "tokens_per_char_mean": 0.6119,
+      "mba_precision": 0.0665,
+      "mba_recall": 0.295,
+      "mba_f1": 0.1086,
+      "clitic_recall": 1.0,
+      "affix_recall": 0.2937,
+      "random_matched_k_f1": 0.1998,
+      "delta_f1_over_chance": -0.0912,
+      "spearman_rho_tokens_morphemes": 0.1134,
+      "prefix_recall": 0.2096,
+      "suffix_recall": 0.505,
+      "prefix_boundaries_total": 773,
+      "suffix_boundaries_total": 301
+    },
+    {
+      "tokenizer": "xlm-roberta-base",
+      "n_words": 903,
+      "fertility_mean": 4.6866,
+      "fertility_ci95": [
+        4.577,
+        4.7918
+      ],
+      "tokens_per_char_mean": 0.4644,
+      "mba_precision": 0.1268,
+      "mba_recall": 0.3915,
+      "mba_f1": 0.1915,
+      "clitic_recall": 0.5,
+      "affix_recall": 0.3913,
+      "random_matched_k_f1": 0.1906,
+      "delta_f1_over_chance": 0.0009,
+      "spearman_rho_tokens_morphemes": 0.0842,
+      "prefix_recall": 0.2988,
+      "suffix_recall": 0.6312,
+      "prefix_boundaries_total": 773,
+      "suffix_boundaries_total": 301
+    },
+    {
+      "tokenizer": "google/mt5-base",
+      "n_words": 903,
+      "fertility_mean": 4.5061,
+      "fertility_ci95": [
+        4.402,
+        4.6168
+      ],
+      "tokens_per_char_mean": 0.4462,
+      "mba_precision": 0.054,
+      "mba_recall": 0.1586,
+      "mba_f1": 0.0806,
+      "clitic_recall": 0.5,
+      "affix_recall": 0.158,
+      "random_matched_k_f1": 0.1894,
+      "delta_f1_over_chance": -0.1089,
+      "spearman_rho_tokens_morphemes": 0.1601,
+      "prefix_recall": 0.1125,
+      "suffix_recall": 0.2757,
+      "prefix_boundaries_total": 773,
+      "suffix_boundaries_total": 301
+    },
+    {
+      "tokenizer": "Llamacha/pos_quechua",
+      "n_words": 903,
+      "fertility_mean": 5.8937,
+      "fertility_ci95": [
+        5.7253,
+        6.0632
+      ],
+      "tokens_per_char_mean": 0.577,
+      "mba_precision": 0.0745,
+      "mba_recall": 0.3052,
+      "mba_f1": 0.1197,
+      "clitic_recall": 0.0,
+      "affix_recall": 0.3058,
+      "random_matched_k_f1": 0.195,
+      "delta_f1_over_chance": -0.0753,
+      "spearman_rho_tokens_morphemes": 0.0678,
+      "prefix_recall": 0.207,
+      "suffix_recall": 0.5548,
+      "prefix_boundaries_total": 773,
+      "suffix_boundaries_total": 301
+    }
+  ],
+  "nouns_polymorphemic": [
+    {
+      "tokenizer": "o200k_base",
+      "n_words": 253,
+      "fertility_mean": 4.3281,
+      "fertility_ci95": [
+        4.0988,
+        4.5573
+      ],
+      "tokens_per_char_mean": 0.5214,
+      "mba_precision": 0.0606,
+      "mba_recall": 0.1661,
+      "mba_f1": 0.0888,
+      "clitic_recall": null,
+      "affix_recall": 0.1661,
+      "random_matched_k_f1": 0.2402,
+      "delta_f1_over_chance": -0.1514,
+      "spearman_rho_tokens_morphemes": 0.1097,
+      "prefix_recall": 0.114,
+      "suffix_recall": 0.2544,
+      "prefix_boundaries_total": 193,
+      "suffix_boundaries_total": 114
+    },
+    {
+      "tokenizer": "cl100k_base",
+      "n_words": 253,
+      "fertility_mean": 4.6838,
+      "fertility_ci95": [
+        4.4427,
+        4.9209
+      ],
+      "tokens_per_char_mean": 0.5604,
+      "mba_precision": 0.0644,
+      "mba_recall": 0.1954,
+      "mba_f1": 0.0969,
+      "clitic_recall": null,
+      "affix_recall": 0.1954,
+      "random_matched_k_f1": 0.2454,
+      "delta_f1_over_chance": -0.1485,
+      "spearman_rho_tokens_morphemes": 0.2291,
+      "prefix_recall": 0.1244,
+      "suffix_recall": 0.3158,
+      "prefix_boundaries_total": 193,
+      "suffix_boundaries_total": 114
+    },
+    {
+      "tokenizer": "xlm-roberta-base",
+      "n_words": 253,
+      "fertility_mean": 3.6957,
+      "fertility_ci95": [
+        3.5455,
+        3.8498
+      ],
+      "tokens_per_char_mean": 0.4497,
+      "mba_precision": 0.1554,
+      "mba_recall": 0.3453,
+      "mba_f1": 0.2144,
+      "clitic_recall": null,
+      "affix_recall": 0.3453,
+      "random_matched_k_f1": 0.2366,
+      "delta_f1_over_chance": -0.0222,
+      "spearman_rho_tokens_morphemes": 0.2117,
+      "prefix_recall": 0.3057,
+      "suffix_recall": 0.4123,
+      "prefix_boundaries_total": 193,
+      "suffix_boundaries_total": 114
+    },
+    {
+      "tokenizer": "google/mt5-base",
+      "n_words": 253,
+      "fertility_mean": 3.5771,
+      "fertility_ci95": [
+        3.4111,
+        3.7391
+      ],
+      "tokens_per_char_mean": 0.4335,
+      "mba_precision": 0.0644,
+      "mba_recall": 0.1368,
+      "mba_f1": 0.0876,
+      "clitic_recall": null,
+      "affix_recall": 0.1368,
+      "random_matched_k_f1": 0.2211,
+      "delta_f1_over_chance": -0.1335,
+      "spearman_rho_tokens_morphemes": 0.1846,
+      "prefix_recall": 0.1762,
+      "suffix_recall": 0.0702,
+      "prefix_boundaries_total": 193,
+      "suffix_boundaries_total": 114
+    },
+    {
+      "tokenizer": "Llamacha/pos_quechua",
+      "n_words": 253,
+      "fertility_mean": 4.6482,
+      "fertility_ci95": [
+        4.4071,
+        4.8893
+      ],
+      "tokens_per_char_mean": 0.5563,
+      "mba_precision": 0.1029,
+      "mba_recall": 0.3094,
+      "mba_f1": 0.1545,
+      "clitic_recall": null,
+      "affix_recall": 0.3094,
+      "random_matched_k_f1": 0.2472,
+      "delta_f1_over_chance": -0.0927,
+      "spearman_rho_tokens_morphemes": 0.1342,
+      "prefix_recall": 0.2383,
+      "suffix_recall": 0.4298,
+      "prefix_boundaries_total": 193,
+      "suffix_boundaries_total": 114
+    }
+  ],
+  "verbs_polymorphemic": [
+    {
+      "tokenizer": "o200k_base",
+      "n_words": 645,
+      "fertility_mean": 6.5473,
+      "fertility_ci95": [
+        6.3395,
+        6.755
+      ],
+      "tokens_per_char_mean": 0.5967,
+      "mba_precision": 0.0637,
+      "mba_recall": 0.2992,
+      "mba_f1": 0.1051,
+      "clitic_recall": null,
+      "affix_recall": 0.2992,
+      "random_matched_k_f1": 0.1798,
+      "delta_f1_over_chance": -0.0748,
+      "spearman_rho_tokens_morphemes": 0.0232,
+      "prefix_recall": 0.1983,
+      "suffix_recall": 0.6096,
+      "prefix_boundaries_total": 575,
+      "suffix_boundaries_total": 187
+    },
+    {
+      "tokenizer": "cl100k_base",
+      "n_words": 645,
+      "fertility_mean": 6.9256,
+      "fertility_ci95": [
+        6.7147,
+        7.1288
+      ],
+      "tokens_per_char_mean": 0.6303,
+      "mba_precision": 0.0657,
+      "mba_recall": 0.3294,
+      "mba_f1": 0.1095,
+      "clitic_recall": null,
+      "affix_recall": 0.3294,
+      "random_matched_k_f1": 0.1868,
+      "delta_f1_over_chance": -0.0773,
+      "spearman_rho_tokens_morphemes": 0.1084,
+      "prefix_recall": 0.2348,
+      "suffix_recall": 0.6203,
+      "prefix_boundaries_total": 575,
+      "suffix_boundaries_total": 187
+    },
+    {
+      "tokenizer": "xlm-roberta-base",
+      "n_words": 645,
+      "fertility_mean": 5.0806,
+      "fertility_ci95": [
+        4.9488,
+        5.2093
+      ],
+      "tokens_per_char_mean": 0.4692,
+      "mba_precision": 0.1185,
+      "mba_recall": 0.4094,
+      "mba_f1": 0.1839,
+      "clitic_recall": null,
+      "affix_recall": 0.4094,
+      "random_matched_k_f1": 0.1909,
+      "delta_f1_over_chance": -0.0071,
+      "spearman_rho_tokens_morphemes": 0.0761,
+      "prefix_recall": 0.2939,
+      "suffix_recall": 0.7647,
+      "prefix_boundaries_total": 575,
+      "suffix_boundaries_total": 187
+    },
+    {
+      "tokenizer": "google/mt5-base",
+      "n_words": 645,
+      "fertility_mean": 4.8744,
+      "fertility_ci95": [
+        4.7457,
+        5.0
+      ],
+      "tokens_per_char_mean": 0.4501,
+      "mba_precision": 0.05,
+      "mba_recall": 0.164,
+      "mba_f1": 0.0767,
+      "clitic_recall": null,
+      "affix_recall": 0.164,
+      "random_matched_k_f1": 0.1772,
+      "delta_f1_over_chance": -0.1006,
+      "spearman_rho_tokens_morphemes": 0.1893,
+      "prefix_recall": 0.087,
+      "suffix_recall": 0.4011,
+      "prefix_boundaries_total": 575,
+      "suffix_boundaries_total": 187
+    },
+    {
+      "tokenizer": "Llamacha/pos_quechua",
+      "n_words": 645,
+      "fertility_mean": 6.3845,
+      "fertility_ci95": [
+        6.1876,
+        6.5767
+      ],
+      "tokens_per_char_mean": 0.5833,
+      "mba_precision": 0.0659,
+      "mba_recall": 0.3005,
+      "mba_f1": 0.1081,
+      "clitic_recall": null,
+      "affix_recall": 0.3005,
+      "random_matched_k_f1": 0.1998,
+      "delta_f1_over_chance": -0.0916,
+      "spearman_rho_tokens_morphemes": 0.0691,
+      "prefix_recall": 0.193,
+      "suffix_recall": 0.631,
+      "prefix_boundaries_total": 575,
+      "suffix_boundaries_total": 187
+    }
+  ],
+  "paired_bootstrap_mba_f1_polymorphemic": {
+    "quberta_minus_xlmr": {
+      "a": "Llamacha/pos_quechua",
+      "b": "xlm-roberta-base",
+      "f1_a": 0.1197,
+      "f1_b": 0.1915,
+      "delta_f1": -0.0718,
+      "ci95": [
+        -0.0872,
+        -0.0573
+      ],
+      "significant_95": true
+    },
+    "quberta_minus_mt5": {
+      "a": "Llamacha/pos_quechua",
+      "b": "google/mt5-base",
+      "f1_a": 0.1197,
+      "f1_b": 0.0806,
+      "delta_f1": 0.0391,
+      "ci95": [
+        0.0267,
+        0.0523
+      ],
+      "significant_95": true
+    },
+    "quberta_minus_o200k": {
+      "a": "Llamacha/pos_quechua",
+      "b": "o200k_base",
+      "f1_a": 0.1197,
+      "f1_b": 0.1032,
+      "delta_f1": 0.0165,
+      "ci95": [
+        0.0071,
+        0.0261
+      ],
+      "significant_95": true
+    },
+    "xlmr_minus_o200k": {
+      "a": "xlm-roberta-base",
+      "b": "o200k_base",
+      "f1_a": 0.1915,
+      "f1_b": 0.1032,
+      "delta_f1": 0.0883,
+      "ci95": [
+        0.0738,
+        0.1034
+      ],
+      "significant_95": true
+    },
+    "o200k_minus_cl100k": {
+      "a": "o200k_base",
+      "b": "cl100k_base",
+      "f1_a": 0.1032,
+      "f1_b": 0.1086,
+      "delta_f1": -0.0054,
+      "ci95": [
+        -0.0108,
+        0.0005
+      ],
+      "significant_95": false
+    }
+  }
+}

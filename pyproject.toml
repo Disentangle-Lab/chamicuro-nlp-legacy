@@ -1,0 +1,53 @@
+[build-system]
+requires = ["setuptools>=69.0", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "chamicuro-nlp-legacy"
+version = "0.1.0"
+description = "Reproducible 5-layer computational linguistics corpus, versioned NFC orthography normalizer, typed clitic/affix boundary parser, leak-free document-level splits, license-gated CLDF + Parquet publisher, and morphological tokenization probe for Chamicuro (ISO 639-3: ccc, Glottocode: cham1318)."
+readme = "README.md"
+requires-python = ">=3.11"
+license = { text = "Apache-2.0" }
+authors = [
+    { name = "Maria Contreras / Disentangle Lab" }
+]
+keywords = [
+    "chamicuro",
+    "chamekolo",
+    "arawakan-languages",
+    "amazonian-languages",
+    "endangered-languages",
+    "low-resource-nlp",
+    "morphological-segmentation",
+    "tokenization",
+    "cldf",
+    "parquet",
+]
+dependencies = [
+    "pydantic>=2.7.0",
+    "pyarrow>=16.0.0",
+    "numpy>=1.26.0",
+    "scipy>=1.12.0",
+]
+
+[project.optional-dependencies]
+probe = [
+    "tiktoken>=0.7.0",
+    "transformers>=4.40.0",
+]
+pdf = [
+    "pymupdf>=1.24.0",
+]
+dev = [
+    "pytest>=8.2.0",
+]
+
+[tool.setuptools.packages.find]
+where = ["."]
+include = ["src*"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+pythonpath = ["."]
+addopts = "-v"
