@@ -20,14 +20,6 @@ configs:
   data_files:
   - split: train
     path: data/chamicuro_units.parquet
-- config_name: cldf_forms
-  data_files:
-  - split: train
-    path: cldf/forms.csv
-- config_name: cldf_examples
-  data_files:
-  - split: train
-    path: cldf/examples.csv
 ---
 
 # Chamicuro NLP Legacy (`ccc` / `cham1318`)
